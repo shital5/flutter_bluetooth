@@ -1,16 +1,36 @@
-# flutter_bluetooth
+# Flutter Bluetooth Demo
 
-A new Flutter project.
+A cross-platform Flutter application demonstrating Bluetooth Low Energy (BLE) device scanning, connection management, and real-time communication.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- BLE device scanning
+- Connect/disconnect to nearby devices
+- Real-time BLE communication
+- Permission handling
+- Reactive BLE state management
+- Clean and scalable Flutter architecture
+- Android & iOS support
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- Flutter
+- Dart
+- BLoC State Management
+- Bluetooth Low Energy (BLE)
+
+---
+
+## Packages Used
+
+```yaml
+cupertino_icons: ^1.0.8
+flutter_bloc: ^9.1.1
+flutter_reactive_ble:
+permission_handler:
+simple_logger:
+sprintf:
